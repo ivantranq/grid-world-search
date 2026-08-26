@@ -6,7 +6,7 @@ Project: Grid world search
 Date Created: 25-08-2026
 """
 
-from .app import GridWorldSearchApplication
+from app.app import GridWorldSearchApplication
 
 if __name__ == "__main__":
     app = GridWorldSearchApplication()
