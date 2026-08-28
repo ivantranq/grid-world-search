@@ -6,6 +6,7 @@ Project: Grid world search
 Date Created: 26-08-2026
 """
 
+import tkinter as tk
 from tkinter import ttk
 
 
@@ -23,6 +24,7 @@ class GridFrame(ttk.Frame):
             master (ttk.Frame): Parent of the GridFrame
         """
         super().__init__(master=master, **kwargs)
+        self._create_grid()
 
     def _create_grid(self, num_row: int = 10, num_col: int = 10) -> None:
         """_summary_
@@ -31,3 +33,5 @@ class GridFrame(ttk.Frame):
             num_row (int, optional): _description_. Defaults to 10.
             num_col (int, optional): _description_. Defaults to 10.
         """
+        self.label = ttk.Label(self, text="hello world")
+        self.label.grid(column=2, row=2, sticky=(tk.W, tk.E))

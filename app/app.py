@@ -9,6 +9,8 @@ Date Created: 26-08-2026
 import tkinter as tk
 from tkinter import ttk
 
+from subframes.grid import GridFrame
+
 
 class GridWorldSearchApplication(ttk.Frame):
     """
@@ -26,10 +28,12 @@ class GridWorldSearchApplication(ttk.Frame):
 
         super().__init__(master=self.root, **kwargs)
 
+        self.grid(column=0, row=0, sticky=(tk.N, tk.W, tk.E, tk.S))
         self._create_frames()
 
     def _create_frames(self):
         """Creates the frames and lays out the grid"""
+        self.grid_frame = GridFrame(master=self)
 
     def launch(self):
         """Run application"""
