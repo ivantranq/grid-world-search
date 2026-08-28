@@ -1,5 +1,5 @@
 """
-Defines the frame which will house the grid
+Defines the frame which will display the grid
 
 Author: Ivan Tranquilan
 Project: Grid world search
@@ -10,17 +10,17 @@ from tkinter import ttk
 
 
 class GridFrame(ttk.Frame):
-    """_summary_
+    """Frame which will display the grid
 
     Args:
-        ttk (_type_): _description_
+        ttk (Frame): Frame class of Themed TK
     """
 
     def __init__(self, master: ttk.Frame, **kwargs):
-        """_summary_
+        """Constructor for GridFrame
 
         Args:
-            master (ttk.Frame): _description_
+            master (ttk.Frame): Parent of the GridFrame
         """
         super().__init__(master=master, **kwargs)
 

@@ -11,17 +11,18 @@ from tkinter import ttk
 
 
 class StatsFrame(ttk.Frame):
-    """_summary_
+    """Frame which will display the statistics of the
+    search algorithm.
 
     Args:
-        ttk (_type_): _description_
+        ttk (Frame): Frame class of Themed TK
     """
 
     def __init__(self, master: ttk.Frame, **kwargs) -> None:
-        """_summary_
+        """Constructor for StatsFrame
 
         Args:
-            master (ttk.Frame): _description_
+            master (ttk.Frame): Parent of the StatsFrame
         """
         super().__init__(master=master, **kwargs)
 

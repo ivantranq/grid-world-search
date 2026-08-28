@@ -10,17 +10,17 @@ from tkinter import ttk
 
 
 class ControlsFrame(ttk.Frame):
-    """_summary_
+    """Frame which will display the controls of the application.
 
     Args:
-        ttk (_type_): _description_
+        ttk (Frame): Frame class of Themed TK
     """
 
     def __init__(self, master: ttk.Frame, **kwargs) -> None:
-        """_summary_
+        """Constructor for ControlsFrame
 
         Args:
-            master (ttk.Frame): _description_
+            master (ttk.Frame): Parent of the ControlsFrame
         """
         super().__init__(master=master, **kwargs)
 
