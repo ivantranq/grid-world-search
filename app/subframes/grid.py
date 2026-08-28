@@ -1,5 +1,5 @@
 """
-Main file defining the top level application window.
+Defines the frame which will house the grid
 
 Author: Ivan Tranquilan
 Project: Grid world search
