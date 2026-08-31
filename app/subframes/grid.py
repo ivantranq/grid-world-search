@@ -24,6 +24,7 @@ class GridFrame(ttk.Frame):
             master (ttk.Frame): Parent of the GridFrame
         """
         super().__init__(master=master, **kwargs)
+        self.grid(column=0, row=0, sticky=(tk.N, tk.W, tk.S, tk.E))
         self._create_grid()
 
     def _create_grid(self, num_row: int = 10, num_col: int = 10) -> None:
@@ -33,5 +34,5 @@ class GridFrame(ttk.Frame):
             num_row (int, optional): _description_. Defaults to 10.
             num_col (int, optional): _description_. Defaults to 10.
         """
-        self.label = ttk.Label(self, text="hello world")
-        self.label.grid(column=2, row=2, sticky=(tk.W, tk.E))
+        self.label = ttk.Label(self, text="Grid")
+        self.label.grid(column=0, row=0, sticky=(tk.N, tk.S, tk.W, tk.E))
